@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Background */
+  --color-bg: #050811;
+  --color-bg-1: #0A0E1A;
+  --color-bg-2: #0E1320;
+
+  /* Surfaces */
+  --color-card: #131826;
+  --color-card-2: #181E2F;
+  --color-line: #1E2740;
+  --color-line-soft: #151B2C;
+
+  /* Text */
+  --color-t-1: #FFFFFF;
+  --color-t-2: #DCE2EE;
+  --color-t-3: #8893A8;
+  --color-t-4: #515B73;
+  --color-t-5: #2E3650;
+
+  /* Accents */
+  --color-blue: #6BB6FF;
+  --color-blue-bright: #9CCFFF;
+  --color-green: #4ADE80;
+  --color-gold: #FFD27A;
+  --color-rose: #FF8FA3;
+  --color-purple: #C4A8FF;
+
+  /* Typography */
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+
+  /* Radii */
+  --radius-card: 18px;
+  --radius-card-lg: 22px;
+  --radius-pill: 100px;
+}
+
+html,
+body {
+  background: var(--color-bg);
+  color: var(--color-t-1);
+}
+
+body {
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  font-feature-settings: "tnum", "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(107, 182, 255, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 100% 30%, rgba(107, 182, 255, 0.04) 0%, transparent 50%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
